@@ -1,0 +1,14 @@
+{
+  "text.autocofig.loli_head.title": "Loli Head Configuration",
+  "text.autoconfig.loli_head.option.enable": "Enable",
+  "text.autoconfig.loli_head.option.enable_when_scale_more_than_1": "Enable When Scale More Than One",
+  "text.autoconfig.loli_head.option.enable_when_scale_more_than_1.@Tooltip": "If the scaling of player more than 1.0,still enable the future",
+  "text.autoconfig.loli_head.option.algorithm": "Algorithm",
+  "text.autoconfig.loli_head.option.algorithm.enable": "Enable",
+  "text.autoconfig.loli_head.option.algorithm.enable.@Tooltip": "If enable,the scaling of head will dynamic adjustment, else keep the size",
+  "text.autoconfig.loli_head.option.algorithm.modify_head_scale": "Modify Head Scale",
+  "text.autoconfig.loli_head.option.algorithm.modify_head_scale.@Tooltip": "If enable,it will modify the scaling of head,else the body",
+  "text.autoconfig.loli_head.option.algorithm.ratio": "Ratio",
+  "text.autoconfig.loli_head.option.algorithm.ratio.@Tooltip": "The body scaling decrease by 1,the head scaling will increase by",
+  "text.autoconfig.loli_head.option.custom_head_scale": "Custom Head Size"
+}
